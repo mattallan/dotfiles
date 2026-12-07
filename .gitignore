@@ -8,6 +8,10 @@
 !herdr-nvim/
 !herdr-nvim/**
 
+# rex: the config file only, not the backup Rex keeps beside it
+!rex/
+!rex/init.lua
+
 # herdr: config only, not session state, logs, sockets or downloaded plugin sources
 !herdr/
 !herdr/config.toml
